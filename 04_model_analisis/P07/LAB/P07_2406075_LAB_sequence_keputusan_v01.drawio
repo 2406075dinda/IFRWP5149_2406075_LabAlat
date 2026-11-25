@@ -1,0 +1,163 @@
+<mxfile host="65bd71144e">
+    <diagram name="LAB-UC06 Proses Keputusan" id="seq3885">
+        <mxGraphModel dx="973" dy="754" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="970" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="c5" parent="1" style="html=1;fontStyle=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" value="Petugas Laboratorium" vertex="1">
+                    <mxGeometry height="30" width="140" x="80" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="150" y="90" as="sourcePoint"/>
+                        <mxPoint x="150" y="970" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c7" parent="1" style="html=1;fontStyle=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Sistem Peminjaman" vertex="1">
+                    <mxGeometry height="30" width="140" x="380" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="450" y="90" as="sourcePoint"/>
+                        <mxPoint x="450" y="970" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c9" parent="1" style="html=1;fontStyle=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Peminjaman" vertex="1">
+                    <mxGeometry height="30" width="140" x="680" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="750" y="90" as="sourcePoint"/>
+                        <mxPoint x="750" y="970" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c11" parent="1" style="rounded=0;html=1;fillColor=none;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="115" width="560" x="70" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" parent="1" style="rounded=0;html=1;fillColor=none;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="345" width="760" x="70" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="c21" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="790" width="10" x="445" y="125" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="34" width="10" x="745" y="178" as="geometry"/>
+                </mxCell>
+                <mxCell id="c23" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="30" width="10" x="745" y="675" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="30" width="10" x="745" y="850" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=10;" value="alt" vertex="1">
+                    <mxGeometry height="18" width="45" x="70" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="70" y="375" as="sourcePoint"/>
+                        <mxPoint x="630" y="375" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c14" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;" value="[pengajuan ditemukan dan berstatus Menunggu Keputusan]" vertex="1">
+                    <mxGeometry height="18" width="500" x="120" y="345" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;" value="[pengajuan tidak ditemukan atau status sudah berubah]" vertex="1">
+                    <mxGeometry height="18" width="500" x="120" y="378" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=10;" value="alt" vertex="1">
+                    <mxGeometry height="18" width="45" x="70" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="70" y="755" as="sourcePoint"/>
+                        <mxPoint x="830" y="755" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c19" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;" value="[petugas menyetujui]" vertex="1">
+                    <mxGeometry height="18" width="700" x="120" y="585" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;" value="[petugas menolak]" vertex="1">
+                    <mxGeometry height="18" width="700" x="120" y="760" as="geometry"/>
+                </mxCell>
+                <mxCell id="c25" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="1. membuka fungsi proses keputusan peminjaman">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="150" y="130" as="sourcePoint"/>
+                        <mxPoint x="445" y="130" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c26" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="2. mengambil daftar pengajuan berstatus Menunggu&lt;br&gt;Keputusan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="455" y="180" as="sourcePoint"/>
+                        <mxPoint x="745" y="180" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c27" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="daftar pengajuan berstatus Menunggu Keputusan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="745" y="210" as="sourcePoint"/>
+                        <mxPoint x="455" y="210" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c28" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="3. menampilkan daftar pengajuan Menunggu Keputusan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="445" y="260" as="sourcePoint"/>
+                        <mxPoint x="150" y="260" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c29" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="4. memilih pengajuan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="150" y="310" as="sourcePoint"/>
+                        <mxPoint x="445" y="310" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c30" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="menampilkan pesan pengajuan tidak ditemukan&lt;br&gt;atau statusnya sudah berubah">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="445" y="440" as="sourcePoint"/>
+                        <mxPoint x="150" y="440" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c31" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="5. menampilkan detail pengajuan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="445" y="500" as="sourcePoint"/>
+                        <mxPoint x="150" y="500" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c32" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="6. menyetujui pengajuan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="150" y="625" as="sourcePoint"/>
+                        <mxPoint x="445" y="625" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c33" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="7. prosesKeputusan(): mengubah status&lt;br&gt;menjadi Disetujui">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="455" y="675" as="sourcePoint"/>
+                        <mxPoint x="745" y="675" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c34" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="8. menampilkan hasil: status pengajuan Disetujui">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="445" y="730" as="sourcePoint"/>
+                        <mxPoint x="150" y="730" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c35" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="6. menolak pengajuan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="150" y="800" as="sourcePoint"/>
+                        <mxPoint x="445" y="800" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c36" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="7. mengubah status menjadi Ditolak">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="455" y="850" as="sourcePoint"/>
+                        <mxPoint x="745" y="850" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c37" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="8. menampilkan hasil: status pengajuan Ditolak">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="445" y="905" as="sourcePoint"/>
+                        <mxPoint x="150" y="905" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

@@ -1,0 +1,187 @@
+<mxfile host="65bd71144e">
+    <diagram name="LAB-UC11 Catat Pengembalian" id="seq9787">
+        <mxGraphModel dx="1811" dy="1403" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1260" pageHeight="940" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="c5" parent="1" style="html=1;fontStyle=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" value="Petugas Laboratorium" vertex="1">
+                    <mxGeometry height="30" width="140" x="60" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="130" y="90" as="sourcePoint"/>
+                        <mxPoint x="130" y="940" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c7" parent="1" style="html=1;fontStyle=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Sistem Peminjaman" vertex="1">
+                    <mxGeometry height="30" width="140" x="310" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="380" y="90" as="sourcePoint"/>
+                        <mxPoint x="380" y="940" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c9" parent="1" style="html=1;fontStyle=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Pengembalian" vertex="1">
+                    <mxGeometry height="30" width="140" x="560" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="630" y="90" as="sourcePoint"/>
+                        <mxPoint x="630" y="940" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c11" parent="1" style="html=1;fontStyle=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Peminjaman" vertex="1">
+                    <mxGeometry height="30" width="140" x="810" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="880" y="90" as="sourcePoint"/>
+                        <mxPoint x="880" y="940" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c13" parent="1" style="html=1;fontStyle=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Peralatan" vertex="1">
+                    <mxGeometry height="30" width="140" x="1060" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1130" y="90" as="sourcePoint"/>
+                        <mxPoint x="1130" y="940" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c15" parent="1" style="rounded=0;html=1;fillColor=none;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="115" width="520" x="60" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" parent="1" style="rounded=0;html=1;fillColor=none;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="100" width="860" x="330" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="c23" parent="1" style="rounded=0;html=1;fillColor=none;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="125" width="1130" x="60" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="c28" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="765" width="10" x="375" y="125" as="geometry"/>
+                </mxCell>
+                <mxCell id="c29" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="45" width="10" x="1125" y="428" as="geometry"/>
+                </mxCell>
+                <mxCell id="c30" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="25" width="10" x="1125" y="603" as="geometry"/>
+                </mxCell>
+                <mxCell id="c31" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="40" width="10" x="625" y="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="c32" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="30" width="10" x="875" y="810" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=10;" value="alt" vertex="1">
+                    <mxGeometry height="18" width="45" x="60" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="60" y="295" as="sourcePoint"/>
+                        <mxPoint x="580" y="295" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c18" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;" value="[status peminjaman Dipinjam]" vertex="1">
+                    <mxGeometry height="18" width="460" x="110" y="265" as="geometry"/>
+                </mxCell>
+                <mxCell id="c19" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;" value="[status peminjaman bukan Dipinjam]" vertex="1">
+                    <mxGeometry height="18" width="460" x="110" y="298" as="geometry"/>
+                </mxCell>
+                <mxCell id="c21" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=10;" value="ref" vertex="1">
+                    <mxGeometry height="18" width="45" x="330" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontStyle=1;fontSize=10;align=center;" value="Periksa Kondisi Peralatan (LAB-UC12)" vertex="1">
+                    <mxGeometry height="18" width="740" x="390" y="393" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=10;" value="alt" vertex="1">
+                    <mxGeometry height="18" width="45" x="60" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="c25" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="60" y="640" as="sourcePoint"/>
+                        <mxPoint x="1190" y="640" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c26" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;" value="[kondisi Rusak Ringan atau Rusak Berat]" vertex="1">
+                    <mxGeometry height="18" width="1070" x="110" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="c27" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;" value="[kondisi Baik]" vertex="1">
+                    <mxGeometry height="18" width="1070" x="110" y="643" as="geometry"/>
+                </mxCell>
+                <mxCell id="c33" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="1. memilih fungsi catat pengembalian&lt;br&gt;peralatan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="130" y="130" as="sourcePoint"/>
+                        <mxPoint x="375" y="130" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c34" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="2. menampilkan daftar peminjaman berstatus&lt;br&gt;Dipinjam">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="375" y="180" as="sourcePoint"/>
+                        <mxPoint x="130" y="180" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c35" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="3. memilih peminjaman yang dikembalikan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="130" y="230" as="sourcePoint"/>
+                        <mxPoint x="375" y="230" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c36" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="menampilkan pesan peminjaman tidak&lt;br&gt;berstatus Dipinjam;&lt;br&gt;pencatatan tidak dilanjutkan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="375" y="360" as="sourcePoint"/>
+                        <mxPoint x="130" y="360" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c37" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="4. periksaKondisi()">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="385" y="440" as="sourcePoint"/>
+                        <mxPoint x="1125" y="440" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c38" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="kondisi peralatan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1125" y="470" as="sourcePoint"/>
+                        <mxPoint x="385" y="470" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c39" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="5. mengisi tanggal kembali dan kondisi&lt;br&gt;peralatan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="130" y="530" as="sourcePoint"/>
+                        <mxPoint x="375" y="530" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c40" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="menandai kondisi Rusak Ringan/Rusak Berat pada data peralatan (tanpa denda)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="385" y="615" as="sourcePoint"/>
+                        <mxPoint x="1125" y="615" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c41" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="6. catatPengembalian(): mencatat&lt;br&gt;pengembalian&lt;br&gt;dan kondisi peralatan tanpa denda">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="385" y="720" as="sourcePoint"/>
+                        <mxPoint x="625" y="720" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c42" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="data pengembalian tercatat">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="625" y="760" as="sourcePoint"/>
+                        <mxPoint x="385" y="760" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c43" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="7. mengubah status peminjaman menjadi Selesai">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="385" y="810" as="sourcePoint"/>
+                        <mxPoint x="875" y="810" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c44" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="8. menampilkan konfirmasi pengembalian&lt;br&gt;tercatat, status peminjaman Selesai">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="375" y="880" as="sourcePoint"/>
+                        <mxPoint x="130" y="880" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

@@ -24,4 +24,6 @@ P5 Skenario Use Case: Dari Diagram ke Langkah Kegiatan
 
 P6 Activity Diagram : Dari Skenario ke Alur Aktivitas
 
-P7 : Assessment
+Assessment
+
+P7 : Sequence Diagram: Interaksi Objek berdasarkan Skenario dan Kandidat Class
