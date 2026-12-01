@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="LAB-UC06 Proses Keputusan" id="seq3885">
-        <mxGraphModel dx="973" dy="754" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="970" math="0" shadow="0">
+        <mxGraphModel dx="781" dy="721" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="970" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -44,10 +44,10 @@
                     <mxGeometry height="34" width="10" x="745" y="178" as="geometry"/>
                 </mxCell>
                 <mxCell id="c23" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="30" width="10" x="745" y="675" as="geometry"/>
+                    <mxGeometry height="30" width="10" x="745" y="658" as="geometry"/>
                 </mxCell>
                 <mxCell id="c24" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="30" width="10" x="745" y="850" as="geometry"/>
+                    <mxGeometry height="30" width="10" x="745" y="838" as="geometry"/>
                 </mxCell>
                 <mxCell id="c12" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=10;" value="alt" vertex="1">
                     <mxGeometry height="18" width="45" x="70" y="340" as="geometry"/>
