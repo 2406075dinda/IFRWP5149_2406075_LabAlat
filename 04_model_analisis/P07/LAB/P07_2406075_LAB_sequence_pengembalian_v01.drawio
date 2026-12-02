@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="LAB-UC11 Catat Pengembalian" id="seq9787">
-        <mxGraphModel dx="749" dy="692" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1260" pageHeight="940" math="0" shadow="0">
+        <mxGraphModel dx="886" dy="886" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1260" pageHeight="940" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -56,7 +56,7 @@
                     <mxGeometry height="100" width="860" x="330" y="390" as="geometry"/>
                 </mxCell>
                 <mxCell id="c23" parent="1" style="rounded=0;html=1;fillColor=none;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="125" width="1130" x="60" y="560" as="geometry"/>
+                    <mxGeometry height="125" width="1130" x="60" y="550" as="geometry"/>
                 </mxCell>
                 <mxCell id="c28" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
                     <mxGeometry height="765" width="10" x="375" y="125" as="geometry"/>
@@ -115,7 +115,7 @@
                         <mxPoint x="375" y="130" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c34" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="2. menampilkan daftar peminjaman berstatus&lt;br&gt;Dipinjam">
+                <mxCell id="c34" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="2. menampilkan daftar peminjaman berstatus&lt;br&gt;Dipinjam">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="375" y="180" as="sourcePoint"/>
                         <mxPoint x="130" y="180" as="targetPoint"/>
@@ -127,7 +127,7 @@
                         <mxPoint x="375" y="230" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c36" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="menampilkan pesan peminjaman tidak&lt;br&gt;berstatus Dipinjam;&lt;br&gt;pencatatan tidak dilanjutkan">
+                <mxCell id="c36" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="menampilkan pesan peminjaman tidak&lt;br&gt;berstatus Dipinjam;&lt;br&gt;pencatatan tidak dilanjutkan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="375" y="360" as="sourcePoint"/>
                         <mxPoint x="130" y="360" as="targetPoint"/>
@@ -145,7 +145,7 @@
                         <mxPoint x="385" y="470" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c39" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="5. mengisi tanggal kembali dan kondisi&lt;br&gt;peralatan">
+                <mxCell id="c39" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=0;" value="5. mengisi tanggal kembali dan kondisi&lt;br&gt;peralatan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="130" y="530" as="sourcePoint"/>
                         <mxPoint x="375" y="530" as="targetPoint"/>
@@ -175,7 +175,7 @@
                         <mxPoint x="875" y="810" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c44" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="8. menampilkan konfirmasi pengembalian&lt;br&gt;tercatat, status peminjaman Selesai">
+                <mxCell id="c44" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="8. menampilkan konfirmasi pengembalian&lt;br&gt;tercatat, status peminjaman Selesai">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="375" y="880" as="sourcePoint"/>
                         <mxPoint x="130" y="880" as="targetPoint"/>

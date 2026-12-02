@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="SIA Input Nilai sampai Lihat KHS" id="seq6898">
-        <mxGraphModel dx="453" dy="673" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="1340" math="0" shadow="0">
+        <mxGraphModel dx="608" dy="608" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="1340" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -100,7 +100,7 @@
                         <mxPoint x="375" y="130" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c31" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="2. menampilkan daftar mata kuliah yang&lt;br&gt;diampu">
+                <mxCell id="c31" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="2. menampilkan daftar mata kuliah yang&lt;br&gt;diampu">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="375" y="180" as="sourcePoint"/>
                         <mxPoint x="130" y="180" as="targetPoint"/>
@@ -112,13 +112,13 @@
                         <mxPoint x="375" y="230" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c33" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="4. menampilkan formulir input nilai">
+                <mxCell id="c33" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;startArrow=open;startFill=0;dashed=1;" value="4. menampilkan formulir input nilai">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="375" y="280" as="sourcePoint"/>
                         <mxPoint x="130" y="280" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c34" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="5. mengisi nilai">
+                <mxCell id="c34" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=0;" value="5. mengisi nilai">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="130" y="330" as="sourcePoint"/>
                         <mxPoint x="375" y="330" as="targetPoint"/>
@@ -148,19 +148,19 @@
                         <mxPoint x="385" y="530" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c39" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="8. menampilkan konfirmasi penyimpanan nilai">
+                <mxCell id="c39" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="8. menampilkan konfirmasi penyimpanan nilai">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="375" y="575" as="sourcePoint"/>
                         <mxPoint x="130" y="575" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c40" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="menampilkan pesan nilai di luar rentang;&lt;br&gt;Dosen diminta memperbaiki nilai">
+                <mxCell id="c40" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="menampilkan pesan nilai di luar rentang;&lt;br&gt;Dosen diminta memperbaiki nilai">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="375" y="670" as="sourcePoint"/>
                         <mxPoint x="130" y="670" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c41" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="9. memeriksa dan mengesahkan nilai">
+                <mxCell id="c41" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="9. memeriksa dan mengesahkan nilai">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="880" y="740" as="sourcePoint"/>
                         <mxPoint x="385" y="740" as="targetPoint"/>
@@ -184,7 +184,7 @@
                         <mxPoint x="1130" y="870" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c45" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="12. membuka fungsi lihat KHS">
+                <mxCell id="c45" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="12. membuka fungsi lihat KHS">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="1130" y="920" as="sourcePoint"/>
                         <mxPoint x="385" y="920" as="targetPoint"/>
@@ -196,7 +196,7 @@
                         <mxPoint x="1130" y="970" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c47" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="14. memilih semester">
+                <mxCell id="c47" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="14. memilih semester">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="1130" y="1020" as="sourcePoint"/>
                         <mxPoint x="385" y="1020" as="targetPoint"/>
@@ -214,13 +214,13 @@
                         <mxPoint x="385" y="1135" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c50" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="16. menampilkan KHS: daftar mata kuliah, nilai, dan indeks prestasi semester">
+                <mxCell id="c50" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=0;" value="16. menampilkan KHS: daftar mata kuliah, nilai, dan indeks prestasi semester">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="385" y="1180" as="sourcePoint"/>
                         <mxPoint x="1130" y="1180" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c51" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="menampilkan pesan nilai semester belum dipublikasikan">
+                <mxCell id="c51" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=0;" value="menampilkan pesan nilai semester belum dipublikasikan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="385" y="1265" as="sourcePoint"/>
                         <mxPoint x="1130" y="1265" as="targetPoint"/>

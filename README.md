@@ -27,3 +27,5 @@ P6 Activity Diagram : Dari Skenario ke Alur Aktivitas
 Assessment
 
 P7 : Sequence Diagram: Interaksi Objek berdasarkan Skenario dan Kandidat Class
+
+P7 Perbaikan

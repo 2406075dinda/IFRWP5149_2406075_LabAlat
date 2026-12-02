@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="LAB-UC03 Ajukan Peminjaman" id="seq2580">
-        <mxGraphModel dx="477" dy="639" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1060" math="0" shadow="0">
+        <mxGraphModel dx="578" dy="789" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1060" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -103,19 +103,19 @@
                 <mxCell id="c28" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;" value="[mahasiswa memilih cetak]" vertex="1">
                     <mxGeometry height="18" width="580" x="150" y="895" as="geometry"/>
                 </mxCell>
-                <mxCell id="c32" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="1. memilih peralatan yang akan dipinjam">
+                <mxCell id="c32" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=0;" value="1. memilih peralatan yang akan dipinjam">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="150" y="130" as="sourcePoint"/>
                         <mxPoint x="395" y="130" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c33" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="2. periksa Ketersediaan()">
+                <mxCell id="c33" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=0;" value="2. periksa Ketersediaan()">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="405" y="215" as="sourcePoint"/>
                         <mxPoint x="895" y="215" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c35" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="menampilkan pesan peralatan tidak tersedia;&lt;br&gt;pengajuan tidak dilanjutkan">
+                <mxCell id="c35" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="menampilkan pesan peralatan tidak tersedia;&lt;br&gt;pengajuan tidak dilanjutkan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="395" y="385" as="sourcePoint"/>
                         <mxPoint x="150" y="385" as="targetPoint"/>
@@ -140,13 +140,13 @@
                 <mxCell id="c38" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;" value="4. memeriksa kelengkapan isian" vertex="1">
                     <mxGeometry height="18" width="230" x="450" y="494" as="geometry"/>
                 </mxCell>
-                <mxCell id="c39" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="5. menampilkan ringkasan pengajuan">
+                <mxCell id="c39" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="5. menampilkan ringkasan pengajuan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="395" y="590" as="sourcePoint"/>
                         <mxPoint x="150" y="590" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c40" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="menampilkan pesan isian belum lengkap;&lt;br&gt;peminjam diminta melengkapi isian">
+                <mxCell id="c40" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="menampilkan pesan isian belum lengkap;&lt;br&gt;peminjam diminta melengkapi isian">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="395" y="670" as="sourcePoint"/>
                         <mxPoint x="150" y="670" as="targetPoint"/>
@@ -164,7 +164,7 @@
                         <mxPoint x="645" y="775" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c44" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="8. menampilkan nomor pengajuan">
+                <mxCell id="c44" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="8. menampilkan nomor pengajuan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="395" y="860" as="sourcePoint"/>
                         <mxPoint x="150" y="860" as="targetPoint"/>
@@ -176,7 +176,7 @@
                         <mxPoint x="395" y="945" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c46" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=block;endFill=1;" value="10. menampilkan bukti pengajuan dengan&lt;br&gt;nomor pengajuan">
+                <mxCell id="c46" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="10. menampilkan bukti pengajuan dengan&lt;br&gt;nomor pengajuan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="395" y="995" as="sourcePoint"/>
                         <mxPoint x="150" y="995" as="targetPoint"/>
