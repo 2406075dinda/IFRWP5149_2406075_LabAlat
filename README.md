@@ -29,3 +29,5 @@ Assessment
 P7 : Sequence Diagram: Interaksi Objek berdasarkan Skenario dan Kandidat Class
 
 P7 Perbaikan
+
+P8 Class Diagram: Dari Kebutuhan dan Skenario ke Model Desain
