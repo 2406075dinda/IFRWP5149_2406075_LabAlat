@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="P09 SIA Component" id="p09sia">
-        <mxGraphModel dx="1056" dy="601" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+        <mxGraphModel dx="618" dy="828" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -32,11 +32,11 @@
                     <mxGeometry height="40" width="130" x="370" y="320" as="geometry"/>
                 </mxCell>
                 <mxCell id="c29" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;">
-                    <mxGeometry relative="1" as="geometry">
+                    <mxGeometry relative="1" x="-0.0388" as="geometry">
                         <Array as="points">
                             <mxPoint x="190" y="120"/>
                         </Array>
-                        <mxPoint x="190" y="220" as="sourcePoint"/>
+                        <mxPoint x="190" y="200" as="sourcePoint"/>
                         <mxPoint x="626" y="120" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
@@ -88,14 +88,14 @@
                     <mxGeometry height="18" width="130" x="690" y="555" as="geometry"/>
                 </mxCell>
                 <mxCell id="-xcg2Crl2r9v9uKQJlQk-1" parent="1" style="align=left;overflow=fill;html=1;dropTarget=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20);&quot;&gt;Antarmuka Hasil Studi&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Sumber: objek antarmuka&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;:Sistem Hasil Studi&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;(sequence Pertemuan 7)&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Membutuhkan:&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;- Layanan Nilai&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;- Layanan Mahasiswa&lt;/span&gt;&lt;/p&gt;" vertex="1">
-                    <mxGeometry height="200" width="250" x="90" y="220" as="geometry"/>
+                    <mxGeometry height="220" width="250" x="90" y="200" as="geometry"/>
                 </mxCell>
                 <mxCell id="-xcg2Crl2r9v9uKQJlQk-2" parent="-xcg2Crl2r9v9uKQJlQk-1" style="shape=component;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
                     <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
                         <mxPoint x="-24" y="4" as="offset"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="-xcg2Crl2r9v9uKQJlQk-4" parent="1" style="align=left;overflow=fill;html=1;dropTarget=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20);&quot;&gt;Pengelola Nilai&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Isi class (Pertemuan 8):&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Nilai Mata Kuliah&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Package: Akademik&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Menyediakan: Layanan Nilai&lt;/span&gt;&lt;/p&gt;" vertex="1">
+                <mxCell id="-xcg2Crl2r9v9uKQJlQk-4" parent="1" style="align=left;overflow=fill;html=1;dropTarget=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20);&quot;&gt;Pengelola Nilai&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Isi class (Pertemuan 8):&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Nilai Mata Kuliah&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Package: Akademik&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Menyediakan: Layanan Nilai&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Membutuhan: Layanan Mahasiswa&lt;/span&gt;&lt;/p&gt;" vertex="1">
                     <mxGeometry height="208" width="250" x="546" y="212" as="geometry"/>
                 </mxCell>
                 <mxCell id="-xcg2Crl2r9v9uKQJlQk-5" parent="-xcg2Crl2r9v9uKQJlQk-4" style="shape=component;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
