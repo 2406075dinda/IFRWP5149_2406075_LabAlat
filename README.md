@@ -33,3 +33,5 @@ P7 Perbaikan
 P8 Class Diagram: Dari Kebutuhan dan Skenario ke Model Desain
 
 P9 : Component Diagram: Dari Class dan Package ke Komponen Perangkat Lunak
+
+P10 : Deployment Diagram: dari Komponen ke Lingkungan Implementasi
