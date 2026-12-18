@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="Ie2sNi91wl4ASDN5r7wp" name="Page-1">
-        <mxGraphModel dx="1814" dy="656" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1320" dy="320" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -29,12 +29,12 @@
                 <mxCell id="iiq5Kx-9LO4uLeaP5WTN-39" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;font style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); white-space: nowrap; font-size: 9px;&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/font&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 10px; white-space: nowrap;&quot;&gt;&lt;b style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 10px; white-space: nowrap;&quot;&gt;Antarmuka Hasil Studi&lt;/b&gt;" vertex="1">
                     <mxGeometry height="60" width="160" x="-245" y="535" as="geometry"/>
                 </mxCell>
-                <mxCell id="iiq5Kx-9LO4uLeaP5WTN-40" parent="iiq5Kx-9LO4uLeaP5WTN-39" style="shape=module;jettyWidth=8;jettyHeight=4;strokeColor=#006600;" value="" vertex="1">
+                <mxCell id="iiq5Kx-9LO4uLeaP5WTN-40" parent="iiq5Kx-9LO4uLeaP5WTN-39" style="shape=module;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
                     <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
                         <mxPoint x="-27" y="7" as="offset"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="iiq5Kx-9LO4uLeaP5WTN-41" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;br&gt;Perangkat Pengguna" vertex="1">
+                <mxCell id="iiq5Kx-9LO4uLeaP5WTN-41" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Server Aplikasi" vertex="1">
                     <mxGeometry height="507" width="320" x="176" y="303" as="geometry"/>
                 </mxCell>
                 <mxCell id="iiq5Kx-9LO4uLeaP5WTN-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#6c8ebf;verticalAlign=top;fontSize=10;" value="&lt;font style=&quot;font-size:9px&quot;&gt;&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Lingkungan Eksekusi Aplikasi&lt;/b&gt;" vertex="1">
@@ -43,23 +43,19 @@
                 <mxCell id="iiq5Kx-9LO4uLeaP5WTN-67" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="&lt;font style=&quot;font-size:9px&quot;&gt;&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;Layanan Nilai" vertex="1">
                     <mxGeometry height="60" width="160" x="256" y="396" as="geometry"/>
                 </mxCell>
-                <mxCell id="iiq5Kx-9LO4uLeaP5WTN-68" parent="1" style="shape=module;align=center;spacingLeft=20;html=1;jettyWidth=14;jettyHeight=8;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="&lt;font style=&quot;font-size:9px&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Pengelola Nilai&lt;/b&gt;" vertex="1">
-                    <mxGeometry height="50" width="160" x="256" y="506" as="geometry"/>
-                </mxCell>
                 <mxCell id="iiq5Kx-9LO4uLeaP5WTN-69" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="&lt;font style=&quot;font-size:9px&quot;&gt;&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;Layanan Mahasiswa" vertex="1">
                     <mxGeometry height="60" width="160" x="256" y="591" as="geometry"/>
                 </mxCell>
-                <mxCell id="iiq5Kx-9LO4uLeaP5WTN-70" parent="1" style="shape=module;align=center;spacingLeft=20;html=1;jettyWidth=14;jettyHeight=8;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="&lt;font style=&quot;font-size:9px&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Pengelola Mahasiswa&lt;/b&gt;" vertex="1">
-                    <mxGeometry height="50" width="160" x="256" y="681" as="geometry"/>
-                </mxCell>
-                <mxCell id="iiq5Kx-9LO4uLeaP5WTN-71" edge="1" parent="1" source="iiq5Kx-9LO4uLeaP5WTN-67" style="endArrow=open;dashed=1;html=1;fontSize=8;endFill=0;" target="iiq5Kx-9LO4uLeaP5WTN-68" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
-                    <mxGeometry relative="1" x="-0.2" y="30" as="geometry">
+                <mxCell id="iiq5Kx-9LO4uLeaP5WTN-71" edge="1" parent="1" source="iiq5Kx-9LO4uLeaP5WTN-67" style="endArrow=open;dashed=1;html=1;fontSize=8;endFill=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="QtVttBrAg2_dDiiT3c8I-1" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" x="-0.2593" y="30" as="geometry">
                         <mxPoint as="offset"/>
+                        <mxPoint x="336" y="506" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="iiq5Kx-9LO4uLeaP5WTN-72" edge="1" parent="1" source="iiq5Kx-9LO4uLeaP5WTN-69" style="endArrow=open;dashed=1;html=1;fontSize=8;endFill=0;" target="iiq5Kx-9LO4uLeaP5WTN-70" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+                <mxCell id="iiq5Kx-9LO4uLeaP5WTN-72" edge="1" parent="1" source="iiq5Kx-9LO4uLeaP5WTN-69" style="endArrow=open;dashed=1;html=1;fontSize=8;endFill=0;" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
                     <mxGeometry relative="1" y="30" as="geometry">
                         <mxPoint as="offset"/>
+                        <mxPoint x="336" y="681" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="iiq5Kx-9LO4uLeaP5WTN-73" edge="1" parent="1" source="iiq5Kx-9LO4uLeaP5WTN-67" style="endArrow=open;dashed=1;html=1;fontSize=8;endFill=0;labelBackgroundColor=none;verticalAlign=bottom;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;">
@@ -73,7 +69,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="iiq5Kx-9LO4uLeaP5WTN-76" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Server Basis Data&amp;nbsp;" vertex="1">
-                    <mxGeometry height="383.5" width="305" x="682.5" y="358" as="geometry"/>
+                    <mxGeometry height="383.5" width="305" x="690" y="358" as="geometry"/>
                 </mxCell>
                 <mxCell id="mcFLF7Du_27Ef_HR6eZC-1" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="&lt;font style=&quot;font-size:9px&quot;&gt;&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;Basis Data Akademik&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;(contoh keputusan desain)&lt;/font&gt;" vertex="1">
                     <mxGeometry height="70" width="140" x="790" y="450" as="geometry"/>
@@ -96,6 +92,22 @@
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="496" y="550" as="sourcePoint"/>
                         <mxPoint x="670" y="550" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QtVttBrAg2_dDiiT3c8I-1" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;font style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); white-space: nowrap; font-size: 9px;&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/font&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 10px; white-space: nowrap;&quot;&gt;&lt;b style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 10px; white-space: nowrap;&quot;&gt;Pengelola Nilai&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="60" width="160" x="256" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="QtVttBrAg2_dDiiT3c8I-2" parent="QtVttBrAg2_dDiiT3c8I-1" style="shape=module;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+                    <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+                        <mxPoint x="-27" y="7" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="QtVttBrAg2_dDiiT3c8I-3" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;font style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); white-space: nowrap; font-size: 9px;&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/font&gt;&lt;br style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 10px; white-space: nowrap;&quot;&gt;&lt;b style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); font-size: 10px; white-space: nowrap;&quot;&gt;Pengelola Mahasiswa&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="60" width="160" x="256" y="681.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="QtVttBrAg2_dDiiT3c8I-4" parent="QtVttBrAg2_dDiiT3c8I-3" style="shape=module;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+                    <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+                        <mxPoint x="-27" y="7" as="offset"/>
                     </mxGeometry>
                 </mxCell>
             </root>
